@@ -23,9 +23,9 @@ S: Je daagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en
 P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
 
 ## DOD
-- [ ] Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
-- [ ] Je squad page is online gepubliceerd
-- [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
-- [ ] Je hebt comments in je Node-code waarmee de code is uitgelegd
-- [ ] Je hebt comments in de EJS bestanden waarmee een loop of andere Control Flow is uitgelegd
-- [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+- [x] Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
+- [x] Je squad page is online gepubliceerd
+- [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
+- [x] Je hebt comments in je Node-code waarmee de code is uitgelegd
+- [x] Je hebt comments in de EJS bestanden waarmee een loop of andere Control Flow is uitgelegd
+- [x] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
