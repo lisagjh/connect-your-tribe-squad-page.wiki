@@ -12,15 +12,18 @@ De focus in deze sprint ligt op teambuilding, samenwerken en hoe je een dynamisc
 Je leert met een team een overzichtpagina te ontwerpen en bouwen met data uit een database.
 
 ### Gedragscriteria
-M: Je kiest binnen projecten passende fases van de development-lifecycle
 
-M: Je combineert aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving
+M: Je kiest binnen projecten passende fases van de development-lifecycle (2.1.1)
 
-S: Je werkt in teams, vraagt begeleiding waar nodig en geeft feedback aan teamleden
+S: Je werkt in teams, vraagt begeleiding waar nodig en geeft feedback aan teamleden (2.2.1)
 
-S: Je daagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording
+S: Je draagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording (2.2.2)
 
-P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
+P: Je bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases (2.4.3)
+
+L: Je maakt aangeboden en zelf gevonden materie eigen en gebruikt dit bij leertaken, deelt ervaring binnen de squad (2.5.2)
+
+L: Je kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar (2.5.3)
 
 ## DOD
 - [x] Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
