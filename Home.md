@@ -2,6 +2,11 @@
 
 De focus in deze sprint ligt op teambuilding, samenwerken en hoe je een dynamische website kan maken waar bezoekers ook iets achter kunnen laten.
 
+### Roadmap
+
+![IMG_0722](https://github.com/lisagjh/connect-your-tribe-squad-page/assets/131701505/d827089a-bc9f-4bb5-8ac0-0001d424cebf)
+
+
 ### Doel van deze opdracht:
 Je leert met een team een overzichtpagina te ontwerpen en bouwen met data uit een database.
 
