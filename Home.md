@@ -2,9 +2,16 @@
 
 De focus in deze sprint ligt op teambuilding, samenwerken en hoe je een dynamische website kan maken waar bezoekers ook iets achter kunnen laten.
 
-### Roadmap
+## Roadmap
 
 ![IMG_0722](https://github.com/lisagjh/connect-your-tribe-squad-page/assets/131701505/d827089a-bc9f-4bb5-8ac0-0001d424cebf)
+
+## Kampvuursessie 01.03
+* overleg via teams, codevoorbeelden
+goe dop ge hoogte van elkaar
+fijne samenwerking
+eigen ding maar toch samen
+
 
 
 ### Doel van deze opdracht:
