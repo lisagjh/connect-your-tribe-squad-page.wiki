@@ -1,9 +1,3 @@
-### DLC
-
-
-### Andere
-
-
 ## Sprint Overview
 
 De focus in deze sprint ligt op teambuilding, samenwerken en hoe je een dynamische website kan maken waar bezoekers ook iets achter kunnen laten.
