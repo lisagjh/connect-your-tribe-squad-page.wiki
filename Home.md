@@ -14,6 +14,12 @@ eigen ding maar toch samen
 
 
 
+
+***
+
+
+
+
 ### Doel van deze opdracht:
 Je leert met een team een overzichtpagina te ontwerpen en bouwen met data uit een database.
 
