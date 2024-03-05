@@ -6,11 +6,18 @@ De focus in deze sprint ligt op teambuilding, samenwerken en hoe je een dynamisc
 
 ![IMG_0722](https://github.com/lisagjh/connect-your-tribe-squad-page/assets/131701505/d827089a-bc9f-4bb5-8ac0-0001d424cebf)
 
+
+
+
+
+
+
+
 ## Kampvuursessie 01.03
-* overleg via teams, codevoorbeelden
-goe dop ge hoogte van elkaar
-fijne samenwerking
-eigen ding maar toch samen
+
+Tijdens deze sprint hadden we een teams chat met ons 3en, hier hebben we elkaar vaak dingen gevraagd over de code. ook stuurden we hier af en toe een codevoorbeeld om de ander te helpen.
+Hierdoor wist ik ook waar mijn groepsgenoten mee bezig waren.
+Ik vond dit een erg fijne samenwerking! Iedereen ging erg respectvol met elkaar om. We deden allemaal ons eigen ding, maar toch samen.
 
 
 
