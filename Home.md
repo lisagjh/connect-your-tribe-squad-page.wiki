@@ -34,9 +34,9 @@ Je leert met een team een overzichtpagina te ontwerpen en bouwen met data uit ee
 
 - [ ] M: Je kiest binnen projecten passende fases van de development-lifecycle (2.1.1)
 
-- [ ] S: Je werkt in teams, vraagt begeleiding waar nodig en geeft feedback aan teamleden (2.2.1)
+- [x] S: Je werkt in teams, vraagt begeleiding waar nodig en geeft feedback aan teamleden (2.2.1)
 
-- [ ] S: Je draagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording (2.2.2)
+- [x] S: Je draagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording (2.2.2)
 
 - [ ] P: Je bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases (2.4.3)
 
